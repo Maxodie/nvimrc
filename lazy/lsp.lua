@@ -190,9 +190,9 @@ return {
                     {
                         elements =
                         {
-                            { id = "repl", size = 0.1},
+                            { id = "repl", size = 0.2},
                             { id = "console", size = 0.3},
-                            { id = "scopes", size = 0.5},
+                            { id = "scopes", size = 0.4},
                         },
                         size = 0.25,
                         position = "bottom"
@@ -200,9 +200,9 @@ return {
                     {
                         elements =
                         {
-                            "watches",
-                            "stacks",
-                            "breakpoints",
+                            { id = "stacks", size = 0.4},
+                            { id = "breakpoints", size = 0.3},
+                            { id = "watches", size = 0.2},
                         },
                         size = 40,
                         position = "left"
